@@ -2,3 +2,4 @@
 - patch 7 — freyr panther — sql lab
 - patch 8 — freyr panther — sql lab
 - patch 9 — freyr panther — sql lab
+- patch 10 — freyr panther — sql lab
