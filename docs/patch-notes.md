@@ -9,3 +9,4 @@
 - patch 14 — freyr panther — sql lab
 - patch 15 — freyr panther — sql lab
 - patch 16 — freyr panther — sql lab
+- patch 17 — freyr panther — sql lab
