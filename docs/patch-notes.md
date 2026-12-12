@@ -16,3 +16,4 @@
 - patch 21 — freyr panther — sql lab
 - patch 22 — freyr panther — sql lab
 - patch 23 — freyr panther — sql lab
+- patch 24 — freyr panther — sql lab
