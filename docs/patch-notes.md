@@ -35,3 +35,4 @@
 - patch 40 — freyr panther — sql lab
 - patch 41 — freyr panther — sql lab
 - patch 42 — freyr panther — sql lab
+- patch 43 — freyr panther — sql lab
