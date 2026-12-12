@@ -1,2 +1,3 @@
 # patch notes
 - patch 7 — freyr panther — sql lab
+- patch 8 — freyr panther — sql lab
